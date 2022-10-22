@@ -50,4 +50,4 @@ Enfin, une utilisation de calibre, importante pour moi, est la création de cata
 
 ## En cas de bug
 
-Le mieux, pour rapporter un problème est de pousser la verbosité au maximum (15), de reproduire le problème et de copier le journal. Une courte description du bug avec le journal aidera fortement à comprendre et à corriger tant le plugin que sa documentation. En effet, rapporter que le titre n'est pas décodé correctement quand plusieurs plugins sont sélectionnés, est probablement le fonctionnement normal de calibre, c'est donc à documenter..![](https://github.com/lrpirlet/cal-babelio_db/blob/master/babelio_db/doc/metadata%20general%20setup.png)
+Le mieux, pour rapporter un problème est de pousser la verbosité au maximum (15), de reproduire le problème et de copier le journal. Une courte description du bug avec le journal aidera fortement à comprendre et à corriger tant le plugin que sa documentation. En effet, rapporter que le titre n'est pas décodé correctement quand plusieurs plugins sont sélectionnés, est probablement le fonctionnement normal de calibre, c'est donc à documenter..![](https://github.com/lrpirlet/cal-
