@@ -40,7 +40,7 @@ J'ai donc écris une configuration de ce plugin.
 
 <figcaption>Configuration de la source babelio</figcaption>
 
-![babelio setup](./babelio%20setup.png "babelio setup")</figure>
+![babelio setup](https://github.com/lrpirlet/cal-babelio_db/blob/master/babelio_db/doc/babelio%20setup.png "babelio setup")</figure>
 
 J'ai gardé la fonction d'éviter la recherche d'une couverture. En fait, parce que l'image de couverture se trouve parfois sur amazon, et parce que amazon n'est pas vraiment réactif pour les accès non humain, cette fonction se révèle dans certains cas vraiment très utile. On passe de quelque dizaine de secondes d'attente à une poignée de secondes. C'est très appréciable quand on traite une série de titres.
 
