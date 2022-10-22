@@ -30,7 +30,7 @@ Une fois que les informations de babelio ont été téléchargées, je les augme
 
 <figcaption>sélectionner plus d'une entrée par source</figcaption>
 
-![metadata general setup](./metadata%20general%20setup.png "selectionner plus d'une entrée par source")</figure>
+![metadata general setup](https://github.com/lrpirlet/cal-babelio_db/blob/master/babelio_db/doc/metadata%20general%20setup.png "selectionner plus d'une entrée par source")</figure>
 
 #### Bien sur, on peut l'utiliser autrement...
 
